@@ -1,8 +1,11 @@
 * ## 개발 과정
 > Commits : https://github.com/sangilp/translate/commits/master
 
+***
+
+
 * ## 11월 20일
-###### 주제 선정 및 개발 도구 선정
+> * 주제 선정 및 개발 도구 선정
 
 * ## 11월 25일
 > #### 기본 레이아웃 구현
